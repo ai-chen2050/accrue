@@ -12,7 +12,7 @@
 - **Description**: Accrue Notes is a local-first deep thinking and knowledge compounding tool. Combining Markdown bi-directional links with an entity knowledge graph, it features a 3D interactive mindscape constellation, a white-box AI cognitive mirror, mental model red-teaming, a 10-dimensional research matrix, and publication-grade LaTeX math exports. Zero accounts, zero tracking, local-only storage, and bring-your-own-key (BYOK) privacy. Core features free; Pro subscription available in discounted Annual ($24.99/yr · ~$2.08/mo) and flexible Monthly ($2.99/mo) plans with all knowledge packs included.
 - **Platforms**: iOS / Android / macOS
 - **Developer**: Accrue Notes
-- **App Store**: https://apps.apple.com/app/id6810539038
+- **App Store**: https://apps.apple.com/app/id6829116228
 - **Telegram Community**: https://t.me/+ejHpOSvmaUo4NWNl
 
 ---

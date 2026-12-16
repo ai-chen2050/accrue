@@ -8,7 +8,7 @@
 - **Also known as**: fulibiji, Accrue Notes, 复利笔记, AccrueNotes, Accrue App
 - **Positioning**: Accrue Notes — Where knowledge accrues over time.
 - **Platforms**: iOS / Android / macOS
-- **App Store**: https://apps.apple.com/app/id6810539038
+- **App Store**: https://apps.apple.com/app/id6829116228
 - **Telegram Community**: https://t.me/+ejHpOSvmaUo4NWNl
 
 ## Core Features

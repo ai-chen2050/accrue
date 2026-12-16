@@ -8,7 +8,7 @@
 - **别名**: fulibiji, Accrue, Accrue Notes, AccrueNotes, Accrue App
 - **定位**: 知识随时间产生复利。本地优先的双链知识库与 AI 认知镜像
 - **平台**: iOS / Android / macOS
-- **App Store**: https://apps.apple.com/app/id6810539038
+- **App Store**: https://apps.apple.com/app/id6829116228
 
 ## 核心功能 (Core Features)
 
